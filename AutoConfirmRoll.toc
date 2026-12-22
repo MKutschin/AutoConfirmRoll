@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 16001
 ## Title: AutoConfirmRoll
 ## Notes: Automatically confirms the "this item will bind to you" dialog when rolling on or looting soulbound items.
 ## Version: 1.0.0
-## Author: Codistry
+## Author: Paisen
 ## SavedVariables: AutoConfirmRollDB
 ## IconTexture: Interface\Buttons\UI-GroupLoot-Dice-Up
 
