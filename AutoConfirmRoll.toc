@@ -7,3 +7,5 @@
 ## IconTexture: Interface\Buttons\UI-GroupLoot-Dice-Up
 
 AutoConfirmRoll.lua
+Options.lua
+MinimapButton.lua

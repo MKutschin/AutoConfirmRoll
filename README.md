@@ -25,6 +25,21 @@ follows. It does not read or act on combat data.
 3. Restart the game or type `/reload`, then make sure **AutoConfirmRoll** is
    enabled in the AddOns list on the character select screen.
 
+## Settings page and minimap button
+
+All settings can be changed without slash commands:
+
+- **Settings page:** open the game's Options window, go to **AddOns** and pick
+  **AutoConfirmRoll**, or type `/acr config`. Each setting has a checkbox.
+- **Minimap button:** the dice button at the edge of the minimap.
+  - **Left-click** opens the settings page.
+  - **Right-click** turns the addon on or off. The icon is grey while it is off.
+  - **Drag** moves the button around the minimap; its position is saved.
+  - Hide it with the **Show minimap button** checkbox or `/acr minimap`.
+
+The Options window can't be opened during combat; the addon tells you so in
+chat and you can try again afterwards.
+
 ## Slash commands
 
 | Command          | Effect                                                                 |
@@ -33,6 +48,8 @@ follows. It does not read or act on combat data.
 | `/acr rolls`     | Turn auto-confirming of loot rolls (Need/Greed/Disenchant) on or off.  |
 | `/acr loot`      | Turn auto-confirming of solo bind-on-pickup looting on or off.         |
 | `/acr announce`  | Turn chat messages on or off. When on, each auto-confirm prints the item link. |
+| `/acr minimap`   | Show or hide the minimap button.                                       |
+| `/acr config`    | Open the settings page in the game's Options window.                   |
 | `/acr status`    | Show the current settings.                                             |
 
 Any other argument prints a short usage line.
@@ -48,6 +65,7 @@ sessions. Defaults:
 | Rolls      | on      |
 | Loot       | on      |
 | Announce   | off     |
+| Minimap button | shown |
 
 ## Status and compatibility
 
@@ -55,7 +73,7 @@ This is an early version and has **not yet been tested in the WoW Forever
 client**. It is built on the retail (Mainline 12.x) addon API, which WoW Forever
 is reported to share. Before relying on it, check:
 
-- The `## Interface:` number in `AutoConfirmRoll.toc` (currently `120105`)
+- The `## Interface:` number in `AutoConfirmRoll.toc` (currently `16001`)
   matches the client. You can see the client's number with
   `/dump select(4, GetBuildInfo())`.
 - `ConfirmLootRoll`, `ConfirmLootSlot` and the events `CONFIRM_LOOT_ROLL`,
